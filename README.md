@@ -7,14 +7,14 @@ You forgot to commit. Again.
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USER/did-i-commit/main/did_i_commit.py \
+curl -fsSL https://raw.githubusercontent.com/Evolving2Code/did-i-commit/main/did_i_commit.py \
   -o ~/.local/bin/did-i-commit && chmod +x ~/.local/bin/did-i-commit
 ```
 
 Or, if you insist on packaging a one-file joke:
 
 ```bash
-pip install git+https://github.com/YOUR_USER/did-i-commit.git
+pip install git+https://github.com/Evolving2Code/did-i-commit.git
 ```
 
 ## Usage
