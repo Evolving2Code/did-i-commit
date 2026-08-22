@@ -1,15 +1,6 @@
 <div align="center">
 
-<pre>
-<span style="color:#58a6ff">╔═════════════════════════════════════════════════════════════════════════════════╗</span>
-<span style="color:#58a6ff">║</span> <span style="color:#3fb950">██████╗ ██╗██████╗ </span><span style="color:#6e7681">   </span><span style="color:#79c0ff">██╗</span><span style="color:#6e7681">   </span><span style="color:#f0883e"> ██████╗ ██████╗ ███╗   ███╗███╗   ███╗██╗████████╗</span> <span style="color:#58a6ff">║</span>
-<span style="color:#58a6ff">║</span> <span style="color:#3fb950">██╔══██╗██║██╔══██╗</span><span style="color:#6e7681">   </span><span style="color:#79c0ff">██║</span><span style="color:#6e7681">   </span><span style="color:#f0883e">██╔════╝██╔═══██╗████╗ ████║████╗ ████║██║╚══██╔══╝</span> <span style="color:#58a6ff">║</span>
-<span style="color:#58a6ff">║</span> <span style="color:#3fb950">██║  ██║██║██║  ██║</span><span style="color:#6e7681">   </span><span style="color:#79c0ff">██║</span><span style="color:#6e7681">   </span><span style="color:#f0883e">██║     ██║   ██║██╔████╔██║██╔████╔██║██║   ██║   </span> <span style="color:#58a6ff">║</span>
-<span style="color:#58a6ff">║</span> <span style="color:#3fb950">██║  ██║██║██║  ██║</span><span style="color:#6e7681"> ─ </span><span style="color:#79c0ff">██║</span><span style="color:#6e7681"> ─ </span><span style="color:#f0883e">██║     ██║   ██║██║╚██╔╝██║██║╚██╔╝██║██║   ██║   </span> <span style="color:#58a6ff">║</span>
-<span style="color:#58a6ff">║</span> <span style="color:#3fb950">██████╔╝██║██████╔╝</span><span style="color:#6e7681">   </span><span style="color:#79c0ff">██║</span><span style="color:#6e7681">   </span><span style="color:#f0883e">╚██████╗╚██████╔╝██║ ╚═╝ ██║██║ ╚═╝ ██║██║   ██║   </span> <span style="color:#58a6ff">║</span>
-<span style="color:#58a6ff">║</span> <span style="color:#3fb950">╚═════╝ ╚═╝╚═════╝ </span><span style="color:#6e7681">   </span><span style="color:#79c0ff">╚═╝</span><span style="color:#6e7681">   </span><span style="color:#f0883e"> ╚═════╝ ╚═════╝ ╚═╝     ╚═╝╚═╝     ╚═╝╚═╝   ╚═╝   </span> <span style="color:#58a6ff">║</span>
-<span style="color:#58a6ff">╚═════════════════════════════════════════════════════════════════════════════════╝</span>
-</pre>
+<img src="assets/banner.svg" alt="did-i-commit" width="800" />
 
 ### The CLI that tells you what you already know, but meaner.
 
