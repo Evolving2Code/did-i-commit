@@ -40,8 +40,6 @@ That's it. That's the whole interface.
 
 ## In action
 
-Three moods. One command.
-
 <br>
 
 <p align="center">
