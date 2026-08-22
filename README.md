@@ -1,12 +1,15 @@
 <div align="center">
 
-```
-     _ _     _         _                            _ _
-  __| (_) __| |    ___| |_ ___  _ __ ___  _ __ ___ (_) |_
- / _` | |/ _` |   / __| __/ _ \| '_ ` _ \| '_ ` _ \| | __|
-| (_| | | (_| |   \__ \ || (_) | | | | | | | | | | | | |_
- \__,_|_|\__,_|   |___/\__\___/|_| |_| |_|_| |_| |_|_|\__|
-```
+<pre>
+<span style="color:#58a6ff">╔═════════════════════════════════════════════════════════════════════════════════╗</span>
+<span style="color:#58a6ff">║</span> <span style="color:#3fb950">██████╗ ██╗██████╗ </span><span style="color:#6e7681">   </span><span style="color:#79c0ff">██╗</span><span style="color:#6e7681">   </span><span style="color:#f0883e"> ██████╗ ██████╗ ███╗   ███╗███╗   ███╗██╗████████╗</span> <span style="color:#58a6ff">║</span>
+<span style="color:#58a6ff">║</span> <span style="color:#3fb950">██╔══██╗██║██╔══██╗</span><span style="color:#6e7681">   </span><span style="color:#79c0ff">██║</span><span style="color:#6e7681">   </span><span style="color:#f0883e">██╔════╝██╔═══██╗████╗ ████║████╗ ████║██║╚══██╔══╝</span> <span style="color:#58a6ff">║</span>
+<span style="color:#58a6ff">║</span> <span style="color:#3fb950">██║  ██║██║██║  ██║</span><span style="color:#6e7681">   </span><span style="color:#79c0ff">██║</span><span style="color:#6e7681">   </span><span style="color:#f0883e">██║     ██║   ██║██╔████╔██║██╔████╔██║██║   ██║   </span> <span style="color:#58a6ff">║</span>
+<span style="color:#58a6ff">║</span> <span style="color:#3fb950">██║  ██║██║██║  ██║</span><span style="color:#6e7681"> ─ </span><span style="color:#79c0ff">██║</span><span style="color:#6e7681"> ─ </span><span style="color:#f0883e">██║     ██║   ██║██║╚██╔╝██║██║╚██╔╝██║██║   ██║   </span> <span style="color:#58a6ff">║</span>
+<span style="color:#58a6ff">║</span> <span style="color:#3fb950">██████╔╝██║██████╔╝</span><span style="color:#6e7681">   </span><span style="color:#79c0ff">██║</span><span style="color:#6e7681">   </span><span style="color:#f0883e">╚██████╗╚██████╔╝██║ ╚═╝ ██║██║ ╚═╝ ██║██║   ██║   </span> <span style="color:#58a6ff">║</span>
+<span style="color:#58a6ff">║</span> <span style="color:#3fb950">╚═════╝ ╚═╝╚═════╝ </span><span style="color:#6e7681">   </span><span style="color:#79c0ff">╚═╝</span><span style="color:#6e7681">   </span><span style="color:#f0883e"> ╚═════╝ ╚═════╝ ╚═╝     ╚═╝╚═╝     ╚═╝╚═╝   ╚═╝   </span> <span style="color:#58a6ff">║</span>
+<span style="color:#58a6ff">╚═════════════════════════════════════════════════════════════════════════════════╝</span>
+</pre>
 
 ### The CLI that tells you what you already know, but meaner.
 
