@@ -42,38 +42,41 @@ That's it. That's the whole interface.
 
 Three moods. One command.
 
-<div align="center">
+<br>
 
-<table>
-<tr>
-<td align="center" width="33%">
-<picture>
-<source srcset="assets/demo-clean.svg" type="image/svg+xml">
-<img src="assets/demo-clean.png" alt="did-i-commit on a clean repo" width="280" />
-</picture>
-<br><strong>✅ Clean repo</strong><br>
-<sub>exit 0</sub>
-</td>
-<td align="center" width="33%">
-<picture>
-<source srcset="assets/demo-day.svg" type="image/svg+xml">
-<img src="assets/demo-day.png" alt="did-i-commit after 12 hours of dirty changes" width="280" />
-</picture>
-<br><strong>⚠️ 12 hours dirty</strong><br>
-<sub>exit 1</sub>
-</td>
-<td align="center" width="33%">
-<picture>
-<source srcset="assets/demo-friday.svg" type="image/svg+xml">
-<img src="assets/demo-friday.png" alt="did-i-commit on Friday" width="280" />
-</picture>
-<br><strong>🔴 Friday override</strong><br>
-<sub>exit 1 · overrides every tier</sub>
-</td>
-</tr>
-</table>
+<p align="center">
+  <strong>✅ Clean repo</strong> · <code>exit 0</code>
+</p>
+<p align="center">
+  <picture>
+    <source srcset="assets/demo-clean.svg" type="image/svg+xml">
+    <img src="assets/demo-clean.png" alt="did-i-commit on a clean repo" width="100%" />
+  </picture>
+</p>
 
-</div>
+<br>
+
+<p align="center">
+  <strong>⚠️ 12 hours dirty</strong> · <code>exit 1</code>
+</p>
+<p align="center">
+  <picture>
+    <source srcset="assets/demo-day.svg" type="image/svg+xml">
+    <img src="assets/demo-day.png" alt="did-i-commit after 12 hours of dirty changes" width="100%" />
+  </picture>
+</p>
+
+<br>
+
+<p align="center">
+  <strong>🔴 Friday override</strong> · <code>exit 1</code> · overrides every tier
+</p>
+<p align="center">
+  <picture>
+    <source srcset="assets/demo-friday.svg" type="image/svg+xml">
+    <img src="assets/demo-friday.png" alt="did-i-commit on Friday" width="100%" />
+  </picture>
+</p>
 
 <details>
 <summary><strong>📟 See what it says at every stage of your decline</strong></summary>
