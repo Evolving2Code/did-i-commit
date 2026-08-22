@@ -1,0 +1,163 @@
+#!/usr/bin/env bash
+
+GREEN='\033[32m'
+YELLOW='\033[33m'
+RED='\033[31m'
+RESET='\033[0m'
+
+CLEAN_MESSAGE='Fully committed. Suspiciously responsible of you.'
+FRIDAY_MESSAGE='It'\''s Friday. Sir. Commit.'
+
+if date --version >/dev/null 2>&1; then
+  DATE_PLATFORM=gnu
+else
+  DATE_PLATFORM=bsd
+fi
+
+file_mtime() {
+  local file="$1"
+  if [[ ! -e "$file" ]]; then
+    return 1
+  fi
+  if [[ "$DATE_PLATFORM" == gnu ]]; then
+    stat -c %Y "$file"
+  else
+    stat -f %m "$file"
+  fi
+}
+
+get_changed_files() {
+  {
+    git diff --name-only 2>/dev/null
+    git diff --cached --name-only 2>/dev/null
+    git ls-files --others --exclude-standard 2>/dev/null
+  } | sed '/^$/d' | sort -u
+}
+
+oldest_changed_mtime() {
+  local oldest=""
+  local mtime file
+
+  while IFS= read -r file; do
+    [[ -z "$file" ]] && continue
+    if [[ -e "$file" ]]; then
+      mtime=$(file_mtime "$file") || continue
+      if [[ -z "$oldest" ]] || (( mtime < oldest )); then
+        oldest="$mtime"
+      fi
+    fi
+  done < <(get_changed_files)
+
+  printf '%s' "$oldest"
+}
+
+last_commit_timestamp() {
+  git log -1 --format=%ct 2>/dev/null
+}
+
+dirty_seconds() {
+  local oldest now commit_ts seconds
+
+  oldest=$(oldest_changed_mtime)
+  now=$(date +%s)
+
+  if [[ -n "$oldest" ]]; then
+    seconds=$((now - oldest))
+  else
+    commit_ts=$(last_commit_timestamp)
+    if [[ -n "$commit_ts" ]]; then
+      seconds=$((now - commit_ts))
+    else
+      seconds=0
+    fi
+  fi
+
+  if (( seconds < 0 )); then
+    seconds=0
+  fi
+
+  printf '%s' "$seconds"
+}
+
+tier_message() {
+  local seconds="$1"
+
+  if (( seconds < 3600 )); then
+    printf '%s' 'You have uncommitted changes. Totally normal.'
+  elif (( seconds < 21600 )); then
+    printf '%s' 'Still uncommitted. It'\''s fine. Everything is fine.'
+  elif (( seconds < 86400 )); then
+    printf '%s' 'It'\''s been a day. Your laptop could die right now.'
+  elif (( seconds < 259200 )); then
+    printf '%s' 'Three days. This is now a personality trait.'
+  elif (( seconds < 604800 )); then
+    printf '%s' 'A WEEK. Are you even going to remember what this code does?'
+  else
+    printf '%s' 'This is no longer '\''in progress.'\'' This is a hostage situation.'
+  fi
+}
+
+tier_color() {
+  local seconds="$1"
+
+  if (( seconds < 21600 )); then
+    printf '%s' "$GREEN"
+  elif (( seconds < 259200 )); then
+    printf '%s' "$YELLOW"
+  else
+    printf '%s' "$RED"
+  fi
+}
+
+colorize() {
+  local text="$1"
+  local color="$2"
+  local use_color="$3"
+
+  if [[ "$use_color" == true ]]; then
+    printf '%b%s%b\n' "$color" "$text" "$RESET"
+  else
+    printf '%s\n' "$text"
+  fi
+}
+
+main() {
+  local quiet=false
+  local use_color=false
+  local inside status seconds message color
+
+  if [[ "${1:-}" == "--quiet" ]]; then
+    quiet=true
+  fi
+
+  if [[ "$quiet" == false ]] && [[ -t 1 ]]; then
+    use_color=true
+  fi
+
+  inside=$(git rev-parse --is-inside-work-tree 2>/dev/null) || inside=""
+  if [[ "$inside" != true ]]; then
+    printf '%s\n' 'Error: current directory is not inside a git repository.' >&2
+    exit 1
+  fi
+
+  status=$(git status --porcelain 2>/dev/null)
+  if [[ -z "$status" ]]; then
+    colorize "$CLEAN_MESSAGE" "$GREEN" "$use_color"
+    exit 0
+  fi
+
+  seconds=$(dirty_seconds)
+
+  if [[ "$(date +%A)" == Friday ]]; then
+    message="$FRIDAY_MESSAGE"
+    color="$RED"
+  else
+    message=$(tier_message "$seconds")
+    color=$(tier_color "$seconds")
+  fi
+
+  colorize "$message" "$color" "$use_color"
+  exit 1
+}
+
+main "$@"

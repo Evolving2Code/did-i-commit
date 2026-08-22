@@ -1,54 +1,66 @@
-# did-i-commit
+<div align="center">
 
-You forgot to commit. Again.
+```
+     _ _     _         _                            _ _
+  __| (_) __| |    ___| |_ ___  _ __ ___  _ __ ___ (_) |_
+ / _` | |/ _` |   / __| __/ _ \| '_ ` _ \| '_ ` _ \| | __|
+| (_| | | (_| |   \__ \ || (_) | | | | | | | | | | | | |_
+ \__,_|_|\__,_|   |___/\__\___/|_| |_| |_|_| |_| |_|_|\__|
+```
 
-`did-i-commit` checks your git working tree and tells you how irresponsible you are, with escalating commentary based on how long your changes have been sitting there.
+### The CLI that tells you what you already know, but meaner.
+
+[![Bash](https://img.shields.io/badge/bash-100%25-1f425f?logo=gnu-bash)](https://www.gnu.org/software/bash/)
+[![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)](#)
+[![Maintenance](https://img.shields.io/badge/maintained-never%20again-red)](#)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Friday](https://img.shields.io/badge/friday%20detection-enabled-orange)](#)
+
+</div>
+
+---
+
+Every dev tool wants to add AI, dashboards, and a Slack integration.
+
+**This one just checks if you've committed. And judges you accordingly.**
 
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Evolving2Code/did-i-commit/main/did_i_commit.py \
-  -o ~/.local/bin/did-i-commit && chmod +x ~/.local/bin/did-i-commit
-```
-
-Or, if you insist on packaging a one-file joke:
-
-```bash
-pip install git+https://github.com/Evolving2Code/did-i-commit.git
+curl -o did-i-commit https://raw.githubusercontent.com/Evolving2Code/did-i-commit/main/did-i-commit
+chmod +x did-i-commit
+sudo mv did-i-commit /usr/local/bin/
 ```
 
 ## Usage
 
 ```bash
-did-i-commit
+$ did-i-commit
 ```
 
-Clean repo:
+That's it. That's the whole interface.
 
-```
-Fully committed. Suspiciously responsible of you.
-```
+<details>
+<summary><strong>📟 See what it says at every stage of your decline</strong></summary>
+<br>
 
-Dirty repo (a few hours):
+| Time since last commit | did-i-commit says |
+|---|---|
+| ✅ Clean | `Fully committed. Suspiciously responsible of you.` |
+| 0–1 hour | `You have uncommitted changes. Totally normal.` |
+| 1–6 hours | `Still uncommitted. It's fine. Everything is fine.` |
+| 6–24 hours | `It's been a day. Your laptop could die right now.` |
+| 1–3 days | `Three days. This is now a personality trait.` |
+| 3–7 days | `A WEEK. Are you even going to remember what this code does?` |
+| 7+ days | `This is no longer "in progress." This is a hostage situation.` |
+| Any tier, if Friday | `It's Friday. Sir. Commit.` |
 
-```
-Still uncommitted. It's fine. Everything is fine.
-```
+</details>
 
-Friday, still dirty:
+## Why
 
-```
-It's Friday. Sir. Commit.
-```
-
-Plain output for scripts:
-
-```bash
-did-i-commit --quiet
-```
-
-Exit code `0` when clean, `1` when dirty.
+Because `git status` gives you facts. This gives you consequences.
 
 ## License
 
-MIT
+MIT — do whatever you want, just don't blame this repo for your feelings.
