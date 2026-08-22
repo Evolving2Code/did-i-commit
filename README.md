@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="did-i-commit" width="800" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg" type="image/svg+xml">
+  <source srcset="assets/banner.svg" type="image/svg+xml">
+  <img src="assets/banner.png" alt="did-i-commit" width="800" />
+</picture>
 
 ### The CLI that tells you what you already know, but meaner.
 
@@ -33,6 +37,43 @@ $ did-i-commit
 ```
 
 That's it. That's the whole interface.
+
+## In action
+
+Three moods. One command.
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+<picture>
+<source srcset="assets/demo-clean.svg" type="image/svg+xml">
+<img src="assets/demo-clean.png" alt="did-i-commit on a clean repo" width="280" />
+</picture>
+<br><strong>✅ Clean repo</strong><br>
+<sub>exit 0</sub>
+</td>
+<td align="center" width="33%">
+<picture>
+<source srcset="assets/demo-day.svg" type="image/svg+xml">
+<img src="assets/demo-day.png" alt="did-i-commit after 12 hours of dirty changes" width="280" />
+</picture>
+<br><strong>⚠️ 12 hours dirty</strong><br>
+<sub>exit 1</sub>
+</td>
+<td align="center" width="33%">
+<picture>
+<source srcset="assets/demo-friday.svg" type="image/svg+xml">
+<img src="assets/demo-friday.png" alt="did-i-commit on Friday" width="280" />
+</picture>
+<br><strong>🔴 Friday override</strong><br>
+<sub>exit 1 · overrides every tier</sub>
+</td>
+</tr>
+</table>
+
+</div>
 
 <details>
 <summary><strong>📟 See what it says at every stage of your decline</strong></summary>
