@@ -43,7 +43,7 @@ That's it. That's the whole interface.
 <br>
 
 <p align="center">
-  <strong>✅ Clean repo</strong> · <code>exit 0</code>
+  <strong>✅ Clean repo</strong>
 </p>
 <p align="center">
   <picture>
@@ -55,7 +55,7 @@ That's it. That's the whole interface.
 <br>
 
 <p align="center">
-  <strong>⚠️ 12 hours dirty</strong> · <code>exit 1</code>
+  <strong>⚠️ 12 hours dirty</strong>
 </p>
 <p align="center">
   <picture>
@@ -67,7 +67,7 @@ That's it. That's the whole interface.
 <br>
 
 <p align="center">
-  <strong>🔴 Friday override</strong> · <code>exit 1</code> · overrides every tier
+  <strong>🔴 Friday override</strong> · unless clean
 </p>
 <p align="center">
   <picture>
